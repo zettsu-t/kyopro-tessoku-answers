@@ -2,6 +2,8 @@
 cat results.txt | tr -cd '+' | wc -c
 
 =======ABCDEFGH
+ABC487:+++
+ABC486:+++++
 ABC485:++++
 ABC484:++++++
 ABC483:++++-
