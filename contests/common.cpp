@@ -132,6 +132,7 @@ void library_sample(std::istream& is, std::ostream& os) {
 }
 
 void solve(std::istream& is, std::ostream& os) {
+    std::ios::sync_with_stdio(false);
     Num n {0};
     std::string s;
     is >> n >> s;
