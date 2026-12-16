@@ -44,7 +44,7 @@ void solve(std::istream& is, std::ostream& os) {
     std::ios::sync_with_stdio(false);
     const auto start_time = std::chrono::steady_clock::now();
     using MilliSec = std::chrono::milliseconds;
-    const MilliSec limit_msec {10000};
+    const MilliSec limit_msec {100};
 
     int n {0};
     is >> n;
@@ -56,15 +56,18 @@ void solve(std::istream& is, std::ostream& os) {
     std::vector<long long int> histogram(n);
     std::set<long long int> numberset;
 
+    auto begin_time = std::chrono::steady_clock::now();
     for(;;) {
-        const auto diff = std::chrono::steady_clock::now() - start_time;
-        if (diff >= limit_msec) {
-            break;
-        }
-
         const auto a = dist(engine);
         histogram.at(a) += 1;
         numberset.insert(a);
+
+        const auto end_time = std::chrono::steady_clock::now();
+        const auto next_time = (end_time - begin_time) + (end_time - start_time);
+        begin_time = end_time;
+        if (next_time >= limit_msec) {
+            break;
+        }
     }
 
     os << format_numbers(histogram, '\n') << "!\n";
