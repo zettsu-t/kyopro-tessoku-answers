@@ -32,6 +32,10 @@ ABC 6,7,8問体制(126..最新)のD問題をだいたい解いて、コンテス
 - [ARC 103まで](ARC-lessons-learned1.md)
 - [AGC](AGC-lessons-learned1.md)
 
+## AtCoder Heuristic Contest
+
+- [AHC 最新](AHC-lessons-learned1.md)
+
 ## 標準出力
 
 コンソールに入力と出力が混ざってどれが出力か分からなくなる。 `grep` で色付けすると、どれが出力か分かる。空行を `_` に置き換えて空行を目立たせる。
